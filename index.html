@@ -403,6 +403,37 @@
             border-radius: 10px;
         }
 
+        /* ===== CORE VALUES ===== */
+        .core-values {
+            padding: clamp(3rem, 7vw, 5rem) 5%;
+            background: var(--light-bg, #f6f6ff);
+            scroll-margin-top: 7rem;
+        }
+
+        .core-values-inner {
+            max-width: 52rem;
+            margin: 0 auto;
+        }
+
+        .core-values h3 {
+            font-size: clamp(1.85rem, 4vw, 2.7rem);
+            line-height: 1.16;
+            margin: 0.5rem 0 1.25rem;
+        }
+
+        .core-values p {
+            margin-bottom: 1rem;
+            line-height: 1.7;
+        }
+
+        .core-values-label {
+            color: var(--gray);
+            font-weight: 600;
+            font-size: 0.95rem;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+        }
+
         /* ===== DIVISIONS SECTION ===== */
         .divisions {
             background-color: #0d1c3d;
@@ -825,6 +856,17 @@
         </div>
     </section>
 
+    <!-- ===== CORE VALUES ===== -->
+    <section class="core-values" id="core-values" aria-labelledby="core-values-heading">
+        <div class="core-values-inner">
+            <h2 class="core-values-label">Core Values</h2>
+            <h3 id="core-values-heading">Democratize access to wealth through real property</h3>
+            <p>More people should have a practical path to building wealth through real estate, including the homes and land they already own. A mortgage is a real obligation, but it doesn’t define what a property can become.</p>
+            <p>We help owners see what their property might support on its own and what could become possible when neighbors choose to work together. An additional home or a shared access plan may make sense only after the costs, risks, and local requirements are understood.</p>
+            <p>Our affordability test is simple: after the costs, does the owner come out ahead? Any collaboration starts with willing owners who understand their options and choose whether to move forward.</p>
+        </div>
+    </section>
+
     <!-- ===== DIVISIONS SECTION ===== -->
     <section class="divisions" id="divisions">
         <div class="section-header scroll-animate">
@@ -920,6 +962,7 @@
                 <h3>Quick Links</h3>
                 <a href="#home">Home</a>
                 <a href="#about">About Us</a>
+                <a href="#core-values">Core Values</a>
                 <a href="#divisions">Our Divisions</a>
                 <a href="#contact">Contact</a>
             </div>
